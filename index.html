@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fundacion Viejitos</title>
+</head>
+<body>
+    <section id="donantesForm">
+    <h2>Datos del Donante</h2>
+    <input type="text" id="donantesForm_inNombre" placeholder="Nombre del Donante"></input>
+    <input type="number" id="donantesForm_inBolivares" placeholder="Cantidad de Bolivares"></input>
+    <input type="number" id="donantesForm_inDolares" placeholder="Cantidad de Dolares"></input>
+    <button id="donantesForm_btProcesar">Procesar</button>
+  </section>
+  <section id="mainForm">
+    <h2>Info de la Fundacion Viejitos</h2>
+    <div id="mainForm_salida"></div>
+  </section>
+  <script type="module">
+    import Cl_principal from "./dist/principal.js";
+    new Cl_principal()
+  </script>
+</body>
+</html>

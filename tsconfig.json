@@ -109,9 +109,8 @@
     /* Completeness */
     // "skipDefaultLibCheck": true,                      /* Skip type checking .d.ts files that are included with TypeScript. */
     "skipLibCheck": true                                 /* Skip type checking all .d.ts files. */
-  }, "files": [
-    "src/Cl_Donante.ts",
-    "src/Cl_Fundacion.ts",
-    "src/principal.ts"
+  },
+  "include": [
+    "src/**/*.ts",
   ]
 }

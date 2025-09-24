@@ -1,14 +1,11 @@
-import Cl_Donante from "./Cl_Donante";
-
 export default class Cl_Fundacion {
-    private acmBolivares: number = 0;
-    private acmDolares: number = 0
-    private auxMayor: number = 0;
-    private auxDonanteMayor: string = "";
-
-    constructor() {}
-
-    procesarDonantes(Donantes: Cl_Donante) {
+    constructor() {
+        this.acmBolivares = 0;
+        this.acmDolares = 0;
+        this.auxMayor = 0;
+        this.auxDonanteMayor = "";
+    }
+    procesarDonantes(Donantes) {
         if (Donantes.aporteBolivaresTotal() > this.auxMayor) {
             this.auxMayor = Donantes.aporteBolivaresTotal();
             this.auxDonanteMayor = Donantes.Nombre;
@@ -16,16 +13,13 @@ export default class Cl_Fundacion {
         this.acmBolivares += Donantes.aporteBolivaresTotal();
         this.acmDolares += Donantes.aporteDolaresTotal();
     }
-
-    totalBolivares(): number {
+    totalBolivares() {
         return this.acmBolivares;
     }
-
-    totalDolares(): number {
+    totalDolares() {
         return this.acmDolares;
     }
-
-    donanteMayor(): string {
+    donanteMayor() {
         return this.auxDonanteMayor;
     }
 }
